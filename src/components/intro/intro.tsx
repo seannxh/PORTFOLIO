@@ -1,4 +1,4 @@
-import profilepic from "../../assets/profile.png";
+import profile from "../../assets/profile.png";
 import hireme from "../../assets/getintouch.png";
 import Typer from "../typewriter/typewriter";
 import React from "react";
@@ -21,8 +21,8 @@ const Intro: React.FC = () => {
           <span>Portfolio</span>
         </div>
         <span className="text-2xl font-light">
-          Software Developer <span className="mx-2">|</span>
-          <span>Full Stack Developer</span>
+          Software Engineer <span className="mx-2"></span>
+          
         </span>
         <p className="mt-4 text-lg font-light">
           Software Engineer
@@ -45,7 +45,7 @@ const Intro: React.FC = () => {
       {/* Profile Image */}
       <div className="flex-shrink-0 mt-20 md:mt-16 mb-8 md:mb-0">
         <img
-          src={profilepic}
+          src={profile}
           alt="Profile"
           className="w-48 h-48 md:w-80 md:h-80 border-2 border-white-800 rounded-full object-cover"
         />
