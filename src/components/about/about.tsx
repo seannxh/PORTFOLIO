@@ -13,7 +13,7 @@ const About: React.FC = () => {
 
       {/* About Description */}
       <p className="text-lg text-white opacity-80 text-center leading-relaxed max-w-3xl mx-auto mb-12">
-        I am a versatile Software Engineer with experience in full-stack development, AI model evaluation, and cloud-based deployments. I have built and deployed secure, scalable applications using React, Spring Boot, Django, Node.js, and AWS, while applying CI/CD pipelines and strong database design with PostgreSQL, MySQL, and MongoDB. My background includes evaluating and debugging AI-generated code, enhancing reliability, and improving user experiences. I bring adaptability, a collaborative mindset, and a drive to keep learning and building impactful solutions.
+        I am a Software Engineer with full-stack experience, most recently on Affirm's checkout team as a Software Engineer apprentice. There I led the technical spec for a fix to checkout creation errors, built a Playwright end-to-end test suite for a newly shipped product, prepared checkout for Black Friday traffic, rebuilt observability dashboards, and led a redesign of the developer docs. Outside of work, I build and deploy full-stack apps with React, TypeScript, Spring Boot, and Django on PostgreSQL and MySQL, including an expense tracker with Google sign-in and a hardened, tested API. A General Assembly Software Engineering Immersive graduate, I care about reliability, clear communication, and owning work from spec to release.
       </p>
 
       {/* About Bars */}
