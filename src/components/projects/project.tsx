@@ -53,8 +53,8 @@ const Projects: React.FC = () => {
           {
             title: "Expense Tracker App",
             image: expense,
-            description: "A full-stack app to track expenses with data visualization, and AWS deployment.",
-            liveLink: 'http://expensefrontendreal.s3-website-us-east-1.amazonaws.com/login',
+            description: "A full-stack app to track expenses with interactive dashboards, Google sign-in, and a Spring Boot API, deployed on Vercel and Render.",
+            liveLink: 'https://ledgerly-tracker-seven.vercel.app',
             repoLink: 'https://github.com/seannxh/ExpenseTrackerFE',
           }
         ].map((project, index) => (
