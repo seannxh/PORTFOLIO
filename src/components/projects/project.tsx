@@ -1,7 +1,9 @@
 import freelance from '../../../public/freelance.png'
 import wordle from '../../../public/wordle.png'
 import bank from '../../../public/bank.png'
-import expense from '../../../public/expense.png'
+import ledgerly from '../../../public/ledgerly.webp'
+import codeReviewer from '../../../public/codereviewer.webp'
+import sweepbook from '../../../public/sweepbook.webp'
 import React from 'react';
 
 const Projects: React.FC = () => {
@@ -32,30 +34,43 @@ const Projects: React.FC = () => {
           {
             title: 'Wordle',
             image: wordle,
-            description: 'A word-guessing game inspired by Wordle, built with HTML, CSS, and JavaScript.',
+            description: 'A word-guessing game with color hints and an on-screen keyboard. Built with plain JavaScript, HTML, and CSS.',
             liveLink: 'https://wordle-3sov.onrender.com',
             repoLink: 'https://github.com/seannxh/WORDLE',
           },
           {
             title: 'Financial Stone Inc.',
             image: bank,
-            description: 'A full-stack banking application with React, Django, PostgreSQL, and AWS deployment.',
-            liveLink: 'https://finacialstone.us/',
+            description: 'A practice banking app with sign-up, deposits, transfers, and transaction history. Built with React, Django REST Framework, and PostgreSQL.',
+            liveLink: 'https://bankapp-4gry.onrender.com/',
             repoLink: 'https://github.com/seannxh/BANKAPP',
           },
           {
-            title: "Restaurant Website ",
+            title: "Restaurant Website",
             image: freelance,
-            description: 'A modern website for a local restaurant with responsive design and dynamic content.',
+            description: 'A responsive restaurant site with a menu that admins can edit, built with two other developers. Uses React, Node.js, Express, and MongoDB.',
             liveLink: 'https://ferestraunt-gvvc.onrender.com/home',
             repoLink: 'https://github.com/seannxh/DACFEWEBSITE',
           },
           {
-            title: "Expense Tracker App",
-            image: expense,
-            description: "A full-stack app to track expenses with interactive dashboards, Google sign-in, and a Spring Boot API, deployed on Vercel and Render.",
+            title: "Ledgerly",
+            image: ledgerly,
+            description: "An expense tracker with receipt scanning, budgets, and an AI chat that drafts expenses for you to confirm. Built with React, Spring Boot, and MySQL.",
             liveLink: 'https://ledgerly-tracker-seven.vercel.app',
             repoLink: 'https://github.com/seannxh/ExpenseTrackerFE',
+          },
+          {
+            title: "AI Code Reviewer",
+            image: codeReviewer,
+            description: "A GitHub App that reviews pull requests with Claude and comments on the lines that need a fix. Built with React, Spring Boot, and PostgreSQL.",
+            liveLink: 'https://aicodereviewfe.vercel.app',
+            repoLink: 'https://github.com/seannxh/aicodereviewfe',
+          },
+          {
+            title: "Sweepbook",
+            image: sweepbook,
+            description: "Bookkeeping for cleaning companies, being made for an actual client. Tracks pay periods, supply orders, and profit by building. Built with React, Kotlin, and Spring Boot.",
+            liveLink: 'https://sweepbook-web-snx.onrender.com',
           }
         ].map((project, index) => (
           <div key={index} className="w-50 flex flex-col items-center text-center rounded-lg shadow-lg hover:shadow-2xl transition">
@@ -66,9 +81,11 @@ const Projects: React.FC = () => {
               <a href={project.liveLink} target="_blank" rel="noopener noreferrer" className="bg-purple-800 text-white px-4 py-2 rounded-full hover:bg-purple-600 transition">
                 Live
               </a>
-              <a href={project.repoLink} target="_blank" rel="noopener noreferrer" className="bg-purple-800 text-white px-4 py-2 rounded-full hover:bg-purple-600 transition">
-                GitHub
-              </a>
+              {project.repoLink && (
+                <a href={project.repoLink} target="_blank" rel="noopener noreferrer" className="bg-purple-800 text-white px-4 py-2 rounded-full hover:bg-purple-600 transition">
+                  GitHub
+                </a>
+              )}
             </div>
           </div>
         ))}

@@ -25,9 +25,9 @@ const Intro: React.FC = () => {
           
         </span>
         <p className="mt-4 text-lg font-light">
-          Software Engineer
+          React, TypeScript, Kotlin, Java, Spring Boot
           <br />
-          <p className="text-purple-800">U.S Citizen  | Full-time </p>
+          <p className="text-purple-800">U.S. Citizen | Full-time</p>
           <p> Open to Relocate</p>
           <br />
           <span>
