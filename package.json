@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "postbuild": "for f in seansswe nxhswe nohfres; do cp dist/snohwres.pdf dist/$f.pdf; done",
     "lint": "eslint .",
     "preview": "vite preview"
   },
