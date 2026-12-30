@@ -31,7 +31,7 @@ const Projects: React.FC = () => {
             title: "AI Home Repair Dispatcher",
             image: dispatcher,
             clip: 'clips/dispatcher.mp4',
-            description: "An AI agent that works like the front desk of a home repair company. It prices the job, finds open plumbers and holds a visit, and only the homeowner's tap books it. Passed 73 of 79 practice cases (92%) on Claude Haiku 5.5, with 9 of 9 emergencies caught. The live link is a practice demo with made-up plumbers and scripted answers. Built with Python, FastAPI, and React.",
+            description: "An AI agent that works like the front desk of a home repair company. It prices the job, finds open plumbers and holds a visit, and only the homeowner's tap books it. Passed 73 of 79 practice cases (92%) on Claude Haiku 5.5, with 9 of 9 emergencies caught. The live link is a practice demo with made-up plumbers, answered by real Claude up to a small daily budget, then by scripted answers. Built with Python, FastAPI, and React.",
             liveLink: 'https://home-repair-dispatcher-snx.onrender.com',
             liveLabel: 'Practice demo',
             repoLink: 'https://github.com/seannxh/home-repair-dispatcher',
