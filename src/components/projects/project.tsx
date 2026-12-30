@@ -4,6 +4,7 @@ import bank from '../../../public/bank.png'
 import ledgerly from '../../../public/ledgerly.webp'
 import codeReviewer from '../../../public/codereviewer.webp'
 import sweepbook from '../../../public/sweepbook.webp'
+import LoadingImage from '../loadingimage/loadingimage'
 import React from 'react';
 
 const Projects: React.FC = () => {
@@ -65,7 +66,7 @@ const Projects: React.FC = () => {
         ].map((project, index) => (
           <div key={index} className="w-50 flex flex-col items-center text-center rounded-lg shadow-lg hover:shadow-2xl transition">
             <h2 className="text-xl font-semibold text-purple-800 mb-4">{project.title}</h2>
-            <img src={project.image} alt={project.title} className="w-full h-40 object-cover p-6 rounded-lg mb-4" />
+            <LoadingImage src={project.image} alt={project.title} loading="lazy" className="w-full h-40 object-cover p-6 rounded-lg mb-4" />
             <p className="text-white opacity-80 mb-4 p-6 mt-4">{project.description}</p>
             <div className="flex gap-5 mb-6">
               <a href={project.liveLink} target="_blank" rel="noopener noreferrer" className="bg-purple-800 text-white px-4 py-2 rounded-full hover:bg-purple-600 transition">
