@@ -56,7 +56,7 @@ const DemoClip: React.FC<DemoClipProps> = ({ title, image, clip }) => {
       {wanted && (
         <video
           ref={video}
-          src={clip}
+          src={`${import.meta.env.BASE_URL}${clip}`}
           muted
           loop
           playsInline
