@@ -26,12 +26,13 @@ const Projects: React.FC = () => {
             clip: 'clips/sweepbook.mp4',
             description: "Bookkeeping for cleaning companies, being made for an actual client. Tracks pay periods, supply orders, and profit by building. Built with React, Kotlin, and Spring Boot.",
             liveLink: 'https://sweepbook-web-snx.onrender.com',
+            demoLink: 'https://sweepbook-web-snx.onrender.com/#/signin',
           },
           {
             title: "AI Home Repair Dispatcher",
             image: dispatcher,
             clip: 'clips/dispatcher.mp4',
-            description: "An AI agent that works like the front desk of a home repair company. It prices the job, finds open plumbers and holds a visit, and only the homeowner's tap books it. Passed 73 of 79 practice cases (92%) on Claude Haiku 5.5, with 9 of 9 emergencies caught. The live link is a practice demo with made-up plumbers, answered by real Claude up to a small daily budget, then by scripted answers. Built with Python, FastAPI, and React.",
+            description: "An AI agent that works like the front desk of a home repair company. It prices the job, finds open plumbers and holds a visit, and only the homeowner's tap books it. Passed 78 of 79 practice cases (99%) on Claude Haiku 5.5, with 9 of 9 emergencies caught, then 24 of 25 final cases (96%) it was never tuned on. The live link is a practice demo with made-up plumbers, answered by real Claude up to a small daily budget, then by scripted answers. Built with Python, FastAPI, and React.",
             liveLink: 'https://home-repair-dispatcher-snx.onrender.com',
             liveLabel: 'Practice demo',
             repoLink: 'https://github.com/seannxh/home-repair-dispatcher',
@@ -42,6 +43,7 @@ const Projects: React.FC = () => {
             clip: 'clips/codereviewer.mp4',
             description: "A GitHub App that reviews pull requests with Claude and comments on the lines that need a fix. Built with React, Spring Boot, and PostgreSQL.",
             liveLink: 'https://aicodereviewfe.vercel.app',
+            demoLink: 'https://aicodereviewfe.vercel.app/demo/dashboard',
             repoLink: 'https://github.com/seannxh/aicodereviewfe',
           },
           {
@@ -50,6 +52,7 @@ const Projects: React.FC = () => {
             clip: 'clips/ledgerly.mp4',
             description: "An expense tracker with receipt scanning, budgets, and an AI chat that drafts expenses for you to confirm. Built with React, Spring Boot, and MySQL.",
             liveLink: 'https://ledgerly-tracker-seven.vercel.app',
+            demoLink: 'https://ledgerly-tracker-seven.vercel.app/demo',
             repoLink: 'https://github.com/seannxh/ExpenseTrackerFE',
           },
         ].map((project, index) => (
@@ -61,6 +64,11 @@ const Projects: React.FC = () => {
               {project.liveLink && (
                 <a href={project.liveLink} target="_blank" rel="noopener noreferrer" className="bg-purple-800 text-white px-4 py-2 whitespace-nowrap rounded-full hover:bg-purple-600 transition">
                   {project.liveLabel ?? 'Live'}
+                </a>
+              )}
+              {project.demoLink && (
+                <a href={project.demoLink} target="_blank" rel="noopener noreferrer" className="bg-purple-800 text-white px-4 py-2 rounded-full hover:bg-purple-600 transition">
+                  Demo
                 </a>
               )}
               {project.repoLink && (
