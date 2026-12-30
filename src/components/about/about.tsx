@@ -13,7 +13,7 @@ const About: React.FC = () => {
 
       {/* About Description */}
       <p className="text-lg text-white opacity-80 text-center leading-relaxed max-w-3xl mx-auto mb-12">
-        I'm Sean, and I love to create and program. I have experience in fintech, and I love building full-stack apps from end to end. I'm excited to contribute, so please feel free to reach out about any opportunity.
+        I'm Sean, a full-stack software engineer who loves to create and program. I have fintech experience from Affirm's checkout team, where I traced checkout errors to their root cause and built end-to-end tests in Playwright. I love building apps from end to end with React, TypeScript, Kotlin, Java and Python on PostgreSQL and MySQL. I'm excited to contribute, so please feel free to reach out about any opportunity.
       </p>
 
       {/* About Bars */}
