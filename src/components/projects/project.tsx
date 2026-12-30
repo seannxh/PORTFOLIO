@@ -18,16 +18,6 @@ const Projects: React.FC = () => {
         </p>
       </div>
 
-      <div className="bg-white/10 border border-white/20 rounded-lg p-4 text-white text-sm max-w-md mx-auto mb-20">
-        <p className="font-semibold text-yellow-200 mb-1">Demo Credentials:</p>
-        <p>
-          <span className="font-medium">Username:</span> user@testing.com
-        </p>
-        <p>
-          <span className="font-medium">Password:</span> User123!
-        </p>
-      </div>
-
       {/* Projects Grid */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
         {[
