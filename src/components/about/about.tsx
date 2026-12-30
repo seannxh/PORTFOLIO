@@ -13,7 +13,7 @@ const About: React.FC = () => {
 
       {/* About Description */}
       <p className="text-lg text-white opacity-80 text-center leading-relaxed max-w-3xl mx-auto mb-12">
-        I am a Software Engineer with full-stack experience, most recently on Affirm's checkout team as a Software Engineer apprentice. There I led the technical spec for a fix to checkout creation errors, built a Playwright end-to-end test suite for a newly shipped product, prepared checkout for Black Friday traffic, rebuilt observability dashboards, and led a redesign of the developer docs. Outside of work, I build and deploy full-stack apps with React, TypeScript, Spring Boot, and Django on PostgreSQL and MySQL, including an expense tracker with Google sign-in and a hardened, tested API. A General Assembly Software Engineering Immersive graduate, I care about reliability, clear communication, and owning work from spec to release.
+        I'm Sean, a full-stack software engineer who loves to create and program. I have fintech experience from Affirm's checkout team, where I traced checkout errors to their root cause and built end-to-end tests in Playwright. I love building apps from end to end with React, TypeScript, Kotlin, Java and Python on PostgreSQL and MySQL. I'm excited to contribute, so please feel free to reach out about any opportunity.
       </p>
 
       {/* About Bars */}

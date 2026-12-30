@@ -8,9 +8,26 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Yesteryear&display=swap" rel="stylesheet">
+    <style>
+      /* First-load screen. React replaces it as soon as the page is ready;
+         the delay means fast visits never see it. */
+      .first-load { position: fixed; inset: 0; display: grid; place-items: center; background: #242424; animation: first-load-in 0.2s 0.3s both; }
+      .first-load p { position: relative; margin: 0; font: 600 30px Poppins, sans-serif; color: #fff; white-space: nowrap; }
+      .first-load b { font-weight: 600; color: #6b21a8; }
+      .first-load span { display: block; animation: first-load-type 2.4s steps(16) infinite alternate; }
+      .first-load i { position: absolute; top: 10%; left: 100%; width: 5px; height: 80%; margin-left: 4px; background: #6b21a8; animation: first-load-cursor 2.4s steps(16) infinite alternate; }
+      @keyframes first-load-in { from { opacity: 0; } }
+      @keyframes first-load-type { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+      @keyframes first-load-cursor { from { left: 0; } to { left: 100%; } }
+      @media (prefers-reduced-motion: reduce) { .first-load span, .first-load i { animation: none; } }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <div class="first-load" role="status" aria-label="Loading">
+        <p><span><b>Sean's</b> Portfolio</span><i></i></p>
+      </div>
+    </div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

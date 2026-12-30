@@ -1,6 +1,7 @@
 import profile from "../../assets/profile.png";
 import hireme from "../../assets/getintouch.png";
 import Typer from "../typewriter/typewriter";
+import LoadingImage from "../loadingimage/loadingimage";
 import React from "react";
 
 const Intro: React.FC = () => {
@@ -25,9 +26,9 @@ const Intro: React.FC = () => {
           
         </span>
         <p className="mt-4 text-lg font-light">
-          Software Engineer
+          React, TypeScript, Kotlin, Java, Spring Boot
           <br />
-          <p className="text-purple-800">U.S Citizen  | Full-time </p>
+          <p className="text-purple-800">U.S. Citizen | Full-time</p>
           <p> Open to Relocate</p>
           <br />
           <span>
@@ -44,7 +45,7 @@ const Intro: React.FC = () => {
 
       {/* Profile Image */}
       <div className="flex-shrink-0 mt-20 md:mt-16 mb-8 md:mb-0">
-        <img
+        <LoadingImage
           src={profile}
           alt="Profile"
           className="w-48 h-48 md:w-80 md:h-80 border-2 border-white-800 rounded-full object-cover"
