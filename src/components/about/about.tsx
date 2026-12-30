@@ -13,7 +13,7 @@ const About: React.FC = () => {
 
       {/* About Description */}
       <p className="text-lg text-white opacity-80 text-center leading-relaxed max-w-3xl mx-auto mb-12">
-        I'm Sean, a full-stack software engineer. I was a Software Engineer Apprentice on Affirm's checkout team from June to December 2026. On my own, I build apps like Ledgerly, an expense tracker, and an AI code reviewer for GitHub. I'm looking for a software engineering role, and I'm open to relocating.
+        I'm Sean, and I love to create and program. I have experience in fintech, and I love building full-stack apps from end to end. I'm excited to contribute, so please feel free to reach out about any opportunity.
       </p>
 
       {/* About Bars */}
